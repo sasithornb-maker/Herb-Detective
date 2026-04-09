@@ -1,11 +1,37 @@
-<div align="center">
+# Herb Detective - Thai Herb Guessing Game
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A fun and educational game to learn about Thai herbs.
 
-  <h1>Built with AI Studio</h2>
+## Deployment to Netlify
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+To deploy this project to Netlify via GitHub, follow these steps:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. **Push to GitHub**:
+   - Create a new repository on GitHub.
+   - Push your code to the repository.
 
-</div>
+2. **Connect to Netlify**:
+   - Log in to [Netlify](https://www.netlify.com/).
+   - Click **"Add new site"** > **"Import an existing project"**.
+   - Select **GitHub** and authorize Netlify.
+   - Choose your `herb-detective` repository.
+
+3. **Build Settings**:
+   - Netlify should automatically detect the settings from `netlify.toml`:
+     - **Build command**: `npm run build`
+     - **Publish directory**: `dist`
+
+4. **Environment Variables**:
+   - Go to **Site settings** > **Environment variables**.
+   - Add the following variable:
+     - `GEMINI_API_KEY`: Your Google Gemini API Key.
+
+5. **Deploy**:
+   - Click **"Deploy site"**. Netlify will build and host your app.
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
